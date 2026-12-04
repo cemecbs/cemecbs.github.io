@@ -1581,6 +1581,41 @@
           "Vals Index": "70.9%"
         }
       }
+    },
+    {
+      id: "inkling-2-mini",
+      name: "Inkling 2 Mini",
+      shortName: "Inkling 2 Mini",
+      lab: "thinkingmachines",
+      releaseDate: "2026-11-20",
+      dateFormatted: "Nov 20, 2026",
+      year: 2026,
+      quarter: "Q4 2026",
+      category: "open-weights",
+      eloIndex: 1390,
+      contextWindow: "Not disclosed",
+      architecture: "Looped Mixture-of-Experts (26.4B total parameters; 24 layers with the middle blocks run three times per token)",
+      license: "Open weights on Hugging Face (license not named in the announcement); available on Tinker for inference and customization",
+      isOpenWeights: true,
+      modalities: ["Text", "Vision"],
+      trainingParadigm: "Sparse MoE with layer looping for small-footprint agentic coding and tool use",
+      summary: "Thinking Machines Lab's smallest Inkling 2 model, an open-weights MoE with a ~20GB memory footprint aimed at local and on-device agent work.",
+      breakthroughs: [
+        "Leads every open-weights model under 100B total parameters on benchmarks including DeepSWE v1.1 (48.2%) and Vals Index v2.2 (46.5%), per Thinking Machines.",
+        "Scores 20.1 on the Artificial Analysis Intelligence Index (v5.0), tied with Qwen3.8-27B for best in its comparison table.",
+        "79.2% on SWE-bench Verified and 77.9% on SWE-bench Pro v2 (Hard) from a ~20GB model.",
+        "0.703 on Stanford Intelligence per Watt (NVIDIA DGX Spark), versus 0.430 for Qwen3.6-35B-A3B."
+      ],
+      benchmarks: {
+        swebench: "79.2%",
+        extra: {
+          "AA Intelligence Idx": "20.1",
+          "Vals Index v2.2": "46.5%",
+          "DeepSWE v1.1": "48.2%",
+          "MMMU Pro": "74.9%",
+          "ARC-AGI v2": "49.3%"
+        }
+      }
     }
   ];
 
@@ -1613,11 +1648,11 @@
       name: "Muse",
       lab: "meta",
       releaseDate: "2026-09-08",
-      dateFormatted: "Sep 8, 2026 · Australia on Nov 17, 2026",
-      status: "Rolling out (US, Singapore, Australia)",
+      dateFormatted: "Sep 8, 2026 · Australia on Nov 17 · UK on Nov 23, 2026",
+      status: "Rolling out (US, Singapore, Australia, UK)",
       formFactor: "Personal agent on a dedicated cloud computer with its own browser (Muse Secure VM)",
-      poweredBy: "Muse Spark at launch; Muse Wonder announced as coming",
-      surfaces: ["iOS", "Android", "muse.ai", "Mac app", "WhatsApp", "AI glasses (coming soon)"],
+      poweredBy: "Muse Spark (Muse Spark 1.3 cited at the UK launch); Muse Wonder announced as coming",
+      surfaces: ["iOS", "Android", "muse.ai", "Mac app", "WhatsApp", "Muse Charm device (US, $299, Dec 2026)", "AI glasses (coming soon)"],
       pricing: "Free for most use, with subscription plans for more; prices not published",
       summary: "Meta's personal AI agent from Meta Superintelligence Labs, used through an app and messaging, that keeps working after the app is closed.",
       capabilities: [
@@ -1626,8 +1661,8 @@
         "Persistent memory that can forget specific things on request.",
         "Purchases go through Link by Stripe with one-time-use cards."
       ],
-      sourceLabel: "about.fb.com: Introducing Muse",
-      sourceUrl: "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+      sourceLabel: "about.fb.com: Introducing Muse in the UK",
+      sourceUrl: "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
     },
     {
       id: "openai-dots",
