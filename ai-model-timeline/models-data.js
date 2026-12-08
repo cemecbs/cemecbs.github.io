@@ -98,6 +98,24 @@
       glow: "rgba(239, 68, 68, 0.4)",
       badgeBg: "rgba(239, 68, 68, 0.15)",
       border: "rgba(239, 68, 68, 0.4)"
+    },
+    amazon: {
+      id: "amazon",
+      name: "Amazon",
+      color: "#facc15",
+      accent: "#eab308",
+      glow: "rgba(250, 204, 21, 0.4)",
+      badgeBg: "rgba(250, 204, 21, 0.15)",
+      border: "rgba(250, 204, 21, 0.4)"
+    },
+    alibaba: {
+      id: "alibaba",
+      name: "Alibaba Qwen",
+      color: "#6366f1",
+      accent: "#4f46e5",
+      glow: "rgba(99, 102, 241, 0.4)",
+      badgeBg: "rgba(99, 102, 241, 0.15)",
+      border: "rgba(99, 102, 241, 0.4)"
     }
   };
 
@@ -1255,7 +1273,7 @@
       eloIndex: 1540,
       contextWindow: "1,000,000 tokens (95% cache discount)",
       architecture: "Native Multimodal TPU Architecture for Cybersecurity & Long-Horizon Software Engineering",
-      license: "Proprietary API: GA Nov 10, 2026 at $2/$10 per M tokens (intro, $4/$20 after Nov 30); first shipped Oct 28 to cyber defenders (Fairwind Program)",
+      license: "Proprietary API: $4/$20 per M tokens since Dec 1, 2026 (GA Nov 10 at $2/$10 intro pricing through Nov 30); first shipped Oct 28 to cyber defenders (Fairwind Program)",
       isOpenWeights: false,
       modalities: ["Text", "Vision", "Audio", "Video", "Code", "Terminal Actions"],
       trainingParadigm: "Full-Lifecycle Defensive RL + Long-Horizon Autonomous Task Planning",
@@ -1616,6 +1634,72 @@
           "ARC-AGI v2": "49.3%"
         }
       }
+    },
+    {
+      id: "amazon-ergo",
+      name: "Amazon Ergo",
+      shortName: "Amazon Ergo",
+      lab: "amazon",
+      releaseDate: "2026-12-01",
+      dateFormatted: "Dec 1, 2026",
+      year: 2026,
+      quarter: "Q4 2026",
+      category: "open-weights",
+      eloIndex: 1480,
+      contextWindow: "Not disclosed",
+      architecture: "Not disclosed (built by Amazon Frontier Model Research)",
+      license: "Fully open weights (license not named in the announcement)",
+      isOpenWeights: true,
+      modalities: ["Not disclosed"],
+      trainingParadigm: "Not disclosed; positioned for software engineering and agentic workflows",
+      summary: "Amazon's first open-weights frontier model, from its Frontier Model Research team: a fast, cost-effective model for software engineering and agentic workflows.",
+      breakthroughs: [
+        "74.2% on DeepSWE (pass@1), second only to Kimi K3.1 Pro (77.9%) and ahead of Claude Opus 5.5 (71.3%) and GPT-6 Astra (71.2%), per Amazon.",
+        "Ranks first among U.S. open-weights models on all seven coding benchmarks Amazon reports, including 31.5% on FrontierSWE v2 and 46.2% on Terminal-Bench 4.0.",
+        "70.0 on the independently run AutomationBench-AA leaderboard, behind only Kimi K3.1 Pro (73.3).",
+        "Averages 14.3 minutes and $1.41 per task on Amazon's internal AI SWE benchmark, versus 21.7 minutes and $1.58 for Kimi K3.1 Pro."
+      ],
+      benchmarks: {
+        extra: {
+          "DeepSWE": "74.2%",
+          "AutomationBench-AA": "70.0",
+          "FrontierSWE v2": "31.5%",
+          "Terminal-Bench 4.0": "46.2%",
+          "Terminal-Bench Science 0.1": "21.3%"
+        }
+      }
+    },
+    {
+      id: "qwen4-35b-a3b",
+      name: "Qwen4-35B-A3B",
+      shortName: "Qwen4-35B-A3B",
+      lab: "alibaba",
+      releaseDate: "2026-12-04",
+      dateFormatted: "Dec 4, 2026",
+      year: 2026,
+      quarter: "Q4 2026",
+      category: "open-weights",
+      eloIndex: 1400,
+      contextWindow: "1,048,576 tokens (native)",
+      architecture: "Multimodal Mixture-of-Experts (~35B main parameters, ~3.8B active per token, plus a ~20.5B per-layer n-gram embedding table; 256 routed experts; Gated DeltaNet + Qwen Sparse Attention hybrid)",
+      license: "Apache 2.0 open weights on Hugging Face (BF16, FP8, GGUF and MLX builds)",
+      isOpenWeights: true,
+      modalities: ["Text", "Vision", "Video"],
+      trainingParadigm: "Sparse MoE with hybrid linear/sparse attention and a Multi-Token Prediction drafter; four reasoning-effort levels (off to xhigh)",
+      summary: "The first open-weights Qwen4 model from Alibaba's Qwen team: an Apache 2.0 multimodal MoE with a native 1M-token context that activates about 3.8B parameters per token.",
+      breakthroughs: [
+        "Native 1,048,576-token context window from a model with ~3.8B active parameters per token (~56B total including its n-gram embedding table).",
+        "Replaces most full attention with Gated DeltaNet layers; every fourth layer uses Qwen Sparse Attention, which selects up to 512 token groups per query.",
+        "~330 tokens per second for a single request and ~2,660 across 64 concurrent requests on one NVIDIA H200 with vLLM, per the launch post.",
+        "Model card lists 86.9 on GPQA Diamond, 61.8 on DeepSWE and 21.2 on Terminal-Bench 4.1."
+      ],
+      benchmarks: {
+        extra: {
+          "GPQA Diamond": "86.9",
+          "DeepSWE": "61.8",
+          "Terminal-Bench 4.1": "21.2"
+        }
+      }
     }
   ];
 
@@ -1673,14 +1757,14 @@
       status: "Gradual rollout",
       formFactor: "Always-on agents inside ChatGPT, each with its own cloud computer and browser",
       poweredBy: "GPT-6 Astra at launch; can draw on other models, incl. GPT-6.1 Terra",
-      surfaces: ["ChatGPT mobile", "ChatGPT desktop", "Web (desktop)", "Voice calls", "Slack", "Texting (US beta)"],
-      pricing: "ChatGPT Pro, Business Premium, Enterprise, Edu and Healthcare plans; no separate price published",
+      surfaces: ["ChatGPT mobile", "ChatGPT desktop", "Web (desktop)", "Voice calls", "Slack", "Texting (beta: US, Canada, Mexico)"],
+      pricing: "ChatGPT Pro, Business, Enterprise, Edu and Healthcare plans, with a gradual rollout to Plus; no separate price published",
       summary: "OpenAI's always-on personal agents in ChatGPT, announced at DevDay, that keep working when your computer is off.",
       capabilities: [
         "A dot runs background agents on several tasks in parallel.",
         "Can start Work and Codex tasks and use connected computers.",
         "Conversations with a dot do not count toward ChatGPT usage limits; tasks it starts in Work or Codex do.",
-        "Not available in the EEA, UK or Switzerland; Enterprise access on by default from Nov 18, 2026."
+        "Now offered in the EEA, UK and Switzerland on Pro, with Plus rolling out gradually; texting a dot is in beta for Pro users in the US, Canada and Mexico."
       ],
       sourceLabel: "OpenAI docs: dots",
       sourceUrl: "https://learn.chatgpt.com/docs/dots"
