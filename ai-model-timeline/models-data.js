@@ -1700,6 +1700,40 @@
           "Terminal-Bench 4.1": "21.2"
         }
       }
+    },
+    {
+      id: "gpt-63-astra",
+      name: "GPT-6.3 Astra",
+      shortName: "GPT-6.3 Astra",
+      lab: "openai",
+      releaseDate: "2026-12-11",
+      dateFormatted: "Dec 11, 2026",
+      year: 2026,
+      quarter: "Q4 2026",
+      category: "flagship",
+      eloIndex: 1554,
+      contextWindow: "1,050,000 tokens (922K max input, 128K max output)",
+      architecture: "Not disclosed",
+      license: "Proprietary API ($8 / $40 per M tokens; $0.40 cached input; $16 / $60 above 272K input tokens)",
+      isOpenWeights: false,
+      modalities: ["Text", "Vision", "Audio", "Video"],
+      trainingParadigm: "Reasoning model with native audio and video perception; Persistent mode for multi-hour autonomous runs in Codex and the Responses API",
+      summary: "OpenAI's new flagship, released three and a half weeks after GPT-6.2 Astra to ChatGPT and Codex (Plus, Pro, Business, Edu, Enterprise) and the API as gpt-6.3-astra.",
+      breakthroughs: [
+        "First Astra model to take in audio and video natively: 90.6% on LVBench at about $0.26 per answer, versus 89.5% at $5.11 for GPT-6.2 Astra.",
+        "Persistent mode lets it work autonomously for hours: 78.5% on open math research problems (averaging 13.1 hours), versus 41.9% for GPT-6.2 Astra at max effort.",
+        "67.3% on Terminal-Bench 4.1, ahead of Claude Fable 5.2 (65.8%) and Gemini 4 Neon (61.2%); 64.0 on the AA Intelligence Index, just behind Fable 5.2 (64.8).",
+        "Same API price as GPT-6.2 Astra, with three times the included Astra usage on ChatGPT Plus, Pro and Business."
+      ],
+      benchmarks: {
+        extra: {
+          "AA Intelligence Idx": "64.0",
+          "Terminal-Bench 4.1": "67.3%",
+          "Vals Index v2.3": "71.7%",
+          "Terminal-Bench-Science 0.1": "78.9%",
+          "LVBench": "90.6%"
+        }
+      }
     }
   ];
 
@@ -1732,8 +1766,8 @@
       name: "Muse",
       lab: "meta",
       releaseDate: "2026-09-08",
-      dateFormatted: "Sep 8, 2026 · Australia on Nov 17 · UK on Nov 23, 2026",
-      status: "Rolling out (US, Singapore, Australia, UK)",
+      dateFormatted: "Sep 8, 2026 · Australia on Nov 17 · UK on Nov 23 · EU on Dec 7, 2026",
+      status: "Rolling out (US, Singapore, Australia, UK, EU)",
       formFactor: "Personal agent on a dedicated cloud computer with its own browser (Muse Secure VM)",
       poweredBy: "Muse Spark (Muse Spark 1.3 cited at the UK launch); Muse Wonder announced as coming",
       surfaces: ["iOS", "Android", "muse.ai", "Mac app", "WhatsApp", "Muse Charm device (US, $299, Dec 2026)", "AI glasses (coming soon)"],
@@ -1745,8 +1779,8 @@
         "Persistent memory that can forget specific things on request.",
         "Purchases go through Link by Stripe with one-time-use cards."
       ],
-      sourceLabel: "about.fb.com: Introducing Muse in the UK",
-      sourceUrl: "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+      sourceLabel: "about.fb.com: Meet Muse, now in the EU",
+      sourceUrl: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
     },
     {
       id: "openai-dots",
