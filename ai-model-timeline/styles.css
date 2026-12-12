@@ -634,16 +634,19 @@ body {
   background: rgba(8, 12, 20, 0.85);
   border-right: 1px solid var(--border-subtle);
   display: flex;
-  flex-direction: column-reverse;
-  justify-content: space-between;
-  padding: 1.5rem 0.5rem;
+  padding: 0;
   z-index: 12;
   backdrop-filter: blur(6px);
   pointer-events: none;
 }
 
 .y-axis-label {
+  position: absolute;
+  left: 26px;
+  right: 6px;
+  transform: translateY(-50%);
   font-size: 0.68rem;
+  line-height: 1;
   font-family: var(--font-mono);
   color: var(--text-muted);
   display: flex;
@@ -660,9 +663,12 @@ body {
 
 .y-axis-title {
   position: absolute;
-  left: 6px;
-  top: 10px;
-  font-size: 0.65rem;
+  left: 4px;
+  top: 50%;
+  transform: translate(0, -50%) rotate(180deg);
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+  font-size: 0.62rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--accent-cyan);
@@ -672,10 +678,10 @@ body {
 /* Connecting Curves SVG Overlay */
 .timeline-curves-svg {
   position: absolute;
-  top: 72px;
+  top: 0; /* paths use full-canvas Y coords from getYForElo */
   left: 0;
   width: 100%;
-  height: calc(100% - 72px);
+  height: 100%;
   pointer-events: none;
   z-index: 5;
 }
@@ -736,6 +742,18 @@ body {
 }
 
 /* Connector stem to baseline */
+/* Graph view: beacon center (18px beacon -> 9px) sits exactly on getYForElo(y) */
+.model-milestone-node.is-graph-anchored {
+  transform: translate(-50%, -9px);
+  transform-origin: 50% 9px;
+}
+
+.model-milestone-node.is-graph-anchored:hover,
+.model-milestone-node.is-graph-anchored:focus-visible,
+.model-milestone-node.is-graph-anchored.is-active {
+  transform: translate(-50%, -9px) scale(1.08);
+}
+
 .node-stem {
   position: absolute;
   width: 1px;

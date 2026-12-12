@@ -425,8 +425,20 @@
   /**
    * Render Capability Graph View (Default: 2D scatter/milestone plot with capability Y-axis)
    */
+  /**
+   * Place y-axis tick labels at the same Y the nodes use (getYForElo),
+   * so label order and spacing always match the plotted models.
+   */
+  function renderYAxisLabels() {
+    const axisTop = DOM.yAxis.offsetTop || 72;
+    const ticks = [1550, 1450, 1350, 1250, 1150, 1050];
+    DOM.yAxis.innerHTML = '<span class="y-axis-title">Capability Tier</span>' +
+      ticks.map(v => `<div class="y-axis-label" style="top:${getYForElo(v) - axisTop}px"><span>${v}</span></div>`).join('');
+  }
+
   function renderGraphView() {
     DOM.yAxis.style.display = 'flex';
+    renderYAxisLabels();
     DOM.axisHeader.style.display = 'flex';
     DOM.curvesSvg.style.display = 'block';
     DOM.nodesLayer.innerHTML = '';
@@ -636,6 +648,8 @@
 
     // Connector stem in graph mode
     if (state.activeView === 'graph') {
+      // Anchor the beacon's center (not the whole node) on the data point
+      node.classList.add('is-graph-anchored');
       const stem = document.createElement('div');
       stem.className = 'node-stem';
       stem.style.height = `${580 - y - 30}px`;
