@@ -948,7 +948,7 @@ body {
 .model-flyout-card {
   position: fixed;
   z-index: 9999;
-  width: 440px;
+  width: 480px;
   max-width: calc(100vw - 32px);
   background: rgba(11, 17, 32, 0.96);
   border: 1px solid var(--flyout-border, rgba(56, 189, 248, 0.45));
@@ -1012,15 +1012,17 @@ body {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: 1rem;
   border-bottom: 1px solid var(--border-subtle);
-  padding-bottom: 0.9rem;
+  padding-bottom: 1rem;
 }
 
 .flyout-header-left {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.4rem;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .flyout-lab-badge {
@@ -1031,10 +1033,12 @@ body {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  line-height: 1.2;
   color: var(--flyout-lab-color, var(--accent-cyan));
 }
 
-.flyout-lab-badge span {
+.flyout-lab-badge > span:first-child {
+  flex-shrink: 0;
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -1047,6 +1051,8 @@ body {
   color: #fff;
   letter-spacing: -0.02em;
   line-height: 1.25;
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .flyout-date-badge {
@@ -1058,16 +1064,29 @@ body {
   color: var(--text-secondary);
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--border-subtle);
-  padding: 0.15rem 0.5rem;
+  padding: 0.3rem 0.6rem;
   border-radius: var(--radius-sm);
-  margin-top: 0.2rem;
+  margin-top: 0.15rem;
   width: fit-content;
+  max-width: 100%;
+  flex-wrap: wrap;
+  row-gap: 0.2rem;
+  line-height: 1.4;
+}
+
+.flyout-date-badge svg {
+  flex-shrink: 0;
+}
+
+#flyoutRelativeDate {
+  white-space: nowrap;
 }
 
 .flyout-header-actions {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.4rem;
+  flex-shrink: 0;
 }
 
 .btn-icon-flyout {
@@ -1105,8 +1124,8 @@ body {
 /* Flyout Key Specs Grid */
 .flyout-specs-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.6rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem 1rem;
   background: rgba(15, 23, 42, 0.6);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
@@ -1116,6 +1135,8 @@ body {
 .spec-cell {
   display: flex;
   flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
 }
 
 .spec-cell-label {
@@ -1130,9 +1151,9 @@ body {
   font-weight: 600;
   color: #e2e8f0;
   font-family: var(--font-mono);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.45;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 /* Flyout Modality Tags */
@@ -1480,9 +1501,10 @@ body {
 
 .agent-card-top {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 0.6rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
 }
 
 .agent-lab-badge {
@@ -1494,9 +1516,13 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--agent-lab-color, var(--accent-cyan));
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding-top: 0.2rem;
 }
 
 .agent-lab-badge::before {
+  flex-shrink: 0;
   content: '';
   width: 6px;
   height: 6px;
@@ -1510,8 +1536,10 @@ body {
   color: var(--text-secondary);
   border: 1px solid var(--border-medium);
   border-radius: var(--radius-full);
-  padding: 0.1rem 0.55rem;
-  text-align: right;
+  padding: 0.2rem 0.65rem;
+  line-height: 1.4;
+  text-align: left;
+  min-width: 0;
 }
 
 .agent-name {
@@ -1664,7 +1692,7 @@ body {
     max-width: 100%;
   }
   .model-flyout-card {
-    width: 380px;
+    width: 420px;
   }
 }
 
