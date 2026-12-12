@@ -1231,6 +1231,71 @@
       }
     },
     {
+      id: "grok-47",
+      name: "Grok 4.7",
+      shortName: "Grok 4.7",
+      lab: "xai",
+      releaseDate: "2026-09-21",
+      dateFormatted: "Sep 21, 2026",
+      year: 2026,
+      quarter: "Q3 2026",
+      category: "flagship",
+      eloIndex: 1525,
+      contextWindow: "500,000 tokens",
+      architecture: "New, larger base model (reported 2.1T parameters, up from 1.5T in Grok 4.6)",
+      license: "Proprietary API ($2 / $6 per M tokens; $0.50 cached input; $4 / $12 at 200K+ prompt tokens)",
+      isOpenWeights: false,
+      modalities: ["Text", "Vision"],
+      trainingParadigm: "Reasoning model (low to xhigh effort); supplemental training on SpaceX engineering, manufacturing and Starlink telemetry data",
+      summary: "xAI's (now SpaceXSI) frontier model for coding, agentic tasks and knowledge work, live at launch in the Grok app, Cursor, Grok Build and the API as grok-4.7, after at least five delays since July.",
+      breakthroughs: [
+        "Reported 2.1 trillion parameters, about 40% larger than Grok 4.6, at the same $2 / $6 per M token price.",
+        "1,695 Elo on GDPval and 1,657 on Artificial Analysis AA-Briefcase, second to Claude Fable 5.1 on both.",
+        "500K-token context window with four reasoning-effort levels and a 20% Batch API discount.",
+        "Musk positioned it roughly on par with Claude Opus 5.0 and sketched Grok 4.8, 4.9 and Grok 5 to follow."
+      ],
+      benchmarks: {
+        extra: {
+          "GDPval (Elo)": "1695",
+          "AA-Briefcase (Elo)": "1657"
+        }
+      }
+    },
+    {
+      id: "gemini-4-argon",
+      name: "Gemini 4 Argon",
+      shortName: "Gemini 4 Argon",
+      lab: "google",
+      releaseDate: "2026-09-30",
+      dateFormatted: "Sep 30, 2026 (preview) · GA Oct 13, 2026",
+      year: 2026,
+      quarter: "Q3 2026",
+      category: "reasoning",
+      eloIndex: 1535,
+      contextWindow: "1,000,000 tokens (unified input + output limit via the Gemini API)",
+      architecture: "Not disclosed",
+      license: "Proprietary API ($4 / $20 per M tokens from Dec 1, 2026; $2 / $10 introductory price through Nov 30)",
+      isOpenWeights: false,
+      modalities: ["Text", "Vision", "Video"],
+      trainingParadigm: "Long-horizon reasoning model trained to find, validate and patch software vulnerabilities, with chain-of-thought misalignment monitoring",
+      summary: "Google's frontier model for long-horizon reasoning, first released to cyber defenders in the Fairwind Program on Sep 30, then generally available on Oct 13 via the Gemini API paid tier, Gemini for business, Antigravity and the Gemini app (Pro and Ultra).",
+      breakthroughs: [
+        "State-of-the-art 77.9% on DeepSWE v1.1 and #1 on Zapier's AutomationBench at 51.3%.",
+        "Raised the Gemini output limit to 1M tokens, up from 64K for earlier Gemini models.",
+        "91.7% on LVBench and 68% on CWE-bench v1 (tied for first); Fairwind partners get it without cyber guardrails.",
+        "Inside Google it cut a quantum subroutine's spacetime cost more than 100x and lifted Antigravity code submissions over 35% with nearly a third fewer rollbacks."
+      ],
+      benchmarks: {
+        extra: {
+          "DeepSWE v1.1": "77.9%",
+          "AutomationBench": "51.3%",
+          "LVBench": "91.7%",
+          "CWE-bench v1": "68%",
+          "ERQA": "87%"
+        }
+      }
+    },
+    {
       id: "gemini-38-flash",
       name: "Gemini 3.8 Flash & Gemini 3.8 Live",
       shortName: "Gemini 3.8 Flash",
@@ -1331,15 +1396,16 @@
       eloIndex: 1440,
       contextWindow: "1,000,000 tokens",
       architecture: "Compact Muse model, the execution layer under Muse Wonder's planning",
-      license: "Proprietary API (Meta Model API: muse-ember-1.0), closed weights",
+      license: "Proprietary API (Meta Model API: muse-ember-1.1, $0.07 / $0.35 per M tokens; 1.0 was $0.10 / $0.50), closed weights",
       isOpenWeights: false,
       modalities: ["Text", "Vision", "Audio", "Video"],
       trainingParadigm: "Trained using Muse Wonder Full for high-volume agent execution",
       summary: "Meta's smallest and cheapest Muse model, built for high-volume agent work: tool calls, coding subtasks and document parsing.",
       breakthroughs: [
         "Scores 36 on the Artificial Analysis Intelligence Index, matching Claude Haiku 5.5.",
-        "Priced at $0.10 / $0.50 per million input/output tokens on the Meta Model API.",
-        "First model Meta trained using Muse Wonder Full. Also offered via Google Cloud and Oracle Cloud."
+        "Launched at $0.10 / $0.50 per million input/output tokens on the Meta Model API.",
+        "First model Meta trained using Muse Wonder Full. Also offered via Google Cloud and Oracle Cloud.",
+        "Muse Ember 1.1 (Dec 7, 2026) adds sparse attention for faster long inputs and better multi-step tool use, and cuts prices 30% to $0.07 / $0.35 per M tokens."
       ],
       benchmarks: {
         extra: {
