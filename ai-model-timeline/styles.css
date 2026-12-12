@@ -540,7 +540,7 @@ body {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg), 0 0 40px -15px rgba(0, 0, 0, 0.9);
   overflow: hidden;
-  min-height: 580px;
+  min-height: 600px;
   display: flex;
   flex-direction: column;
 }
@@ -549,7 +549,7 @@ body {
   position: relative;
   width: 100%;
   height: 100%;
-  min-height: 560px;
+  min-height: 580px;
   overflow-x: auto;
   overflow-y: hidden;
   cursor: grab;
@@ -564,7 +564,7 @@ body {
 .timeline-canvas-content {
   position: relative;
   min-width: 2400px;
-  height: 560px;
+  height: 580px;
   background-image: 
     linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
@@ -577,7 +577,7 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  height: 52px;
+  height: 72px;
   display: flex;
   background: rgba(13, 20, 36, 0.92);
   border-bottom: 1px solid var(--border-subtle);
@@ -590,8 +590,11 @@ body {
   height: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
+  padding-top: 8px;
   padding-left: 0.8rem;
+  box-sizing: border-box;
+  white-space: nowrap;
   border-left: 1px solid rgba(56, 189, 248, 0.35);
   background: linear-gradient(180deg, rgba(56, 189, 248, 0.06) 0%, transparent 100%);
 }
@@ -612,7 +615,8 @@ body {
 .month-tick {
   position: absolute;
   bottom: 0;
-  height: 18px;
+  height: 20px;
+  line-height: 20px;
   border-left: 1px solid rgba(255, 255, 255, 0.08);
   font-size: 0.65rem;
   font-family: var(--font-mono);
@@ -623,7 +627,7 @@ body {
 /* Left-Side Capability Y-Axis in Graph View */
 .timeline-y-axis {
   position: absolute;
-  top: 52px;
+  top: 72px;
   left: 0;
   bottom: 30px;
   width: 90px;
@@ -668,10 +672,10 @@ body {
 /* Connecting Curves SVG Overlay */
 .timeline-curves-svg {
   position: absolute;
-  top: 52px;
+  top: 72px;
   left: 0;
   width: 100%;
-  height: calc(100% - 52px);
+  height: calc(100% - 72px);
   pointer-events: none;
   z-index: 5;
 }

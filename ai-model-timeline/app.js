@@ -413,8 +413,8 @@
   function getYForElo(elo) {
     const minElo = 1020;
     const maxElo = 1560;
-    const canvasHeight = 560;
-    const topPadding = 90;
+    const canvasHeight = 580;
+    const topPadding = 110;
     const bottomPadding = 50;
     const effectiveHeight = canvasHeight - topPadding - bottomPadding;
 
@@ -434,7 +434,7 @@
 
     const currentWidth = BASE_CANVAS_WIDTH * state.zoomLevel;
     DOM.canvasContent.style.minWidth = `${currentWidth}px`;
-    DOM.canvasContent.style.height = '560px';
+    DOM.canvasContent.style.height = '580px';
 
     // Group models by lab to draw trendline curves
     const labPaths = {};
@@ -492,12 +492,12 @@
     );
 
     const trackHeight = 78;
-    const totalHeight = 52 + (activeLabs.length * trackHeight) + 30;
-    DOM.canvasContent.style.height = `${Math.max(560, totalHeight)}px`;
+    const totalHeight = 72 + (activeLabs.length * trackHeight) + 30;
+    DOM.canvasContent.style.height = `${Math.max(580, totalHeight)}px`;
 
     const layoutEl = document.createElement('div');
     layoutEl.className = 'swimlane-layout';
-    layoutEl.style.marginTop = '52px';
+    layoutEl.style.marginTop = '72px';
 
     activeLabs.forEach((lab) => {
       const trackEl = document.createElement('div');
@@ -638,7 +638,7 @@
     if (state.activeView === 'graph') {
       const stem = document.createElement('div');
       stem.className = 'node-stem';
-      stem.style.height = `${560 - y - 30}px`;
+      stem.style.height = `${580 - y - 30}px`;
       stem.style.top = '10px';
       node.appendChild(stem);
     }
