@@ -1807,6 +1807,27 @@
   // Kept separate from FRONTIER_MODELS (not plotted on the capability chart).
   const PERSONAL_AGENTS = [
     {
+      id: "gemini-spark",
+      name: "Gemini Spark",
+      lab: "google",
+      releaseDate: "2026-05-19",
+      dateFormatted: "May 19, 2026 (I/O, beta) · macOS app on Jun 30, 2026",
+      status: "Beta (Google AI Ultra, 18+); wider rollout reported",
+      formFactor: "24/7 personal agent in the Gemini app that keeps working in the cloud after you close your laptop",
+      poweredBy: "Gemini 3.5 on the Antigravity harness (at launch)",
+      surfaces: ["Gemini app", "Gemini macOS app", "Gmail and Workspace apps", "MCP apps (Canva, OpenTable, Instacart)"],
+      pricing: "Google AI Ultra subscription at launch; no separate price",
+      summary: "Google's consumer personal agent, announced at I/O 2026, that runs recurring tasks and multi-step workflows across your apps under your direction.",
+      capabilities: [
+        "Runs recurring or triggered tasks, e.g. scanning monthly card statements for new or hidden subscription fees.",
+        "Can be taught skills and chains multi-step work, such as turning meeting notes from email and chat into a Google Doc plus a draft email.",
+        "Opt-in, you choose which apps it connects to, and it asks first before high-stakes actions like spending money or sending email.",
+        "Came to the Gemini macOS app on Jun 30, 2026 for Ultra subscribers in supported countries; Google said texting, custom sub-agents and local browser control would follow."
+      ],
+      sourceLabel: "blog.google: The Gemini app becomes more agentic",
+      sourceUrl: "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
+    },
+    {
       id: "grok-bot",
       name: "Grok Bot",
       lab: "xai",
@@ -1889,6 +1910,27 @@
       ],
       sourceLabel: "claude.com: Claude Duet",
       sourceUrl: "https://claude.com/blog/claude-duet"
+    },
+    {
+      id: "gemini-minis",
+      name: "Gemini Minis",
+      lab: "google",
+      releaseDate: "2026-12-09",
+      dateFormatted: "Dec 9, 2026",
+      status: "Preview (team Minis first; personal Minis following in waves)",
+      formFactor: "No-code specialized agents in Google Workspace: personal Minis under your identity, team Minis as coworker agents with their own account",
+      poweredBy: "Optimized for Gemini 4 Neon",
+      surfaces: ["Gmail", "Google Chat", "Docs", "Sheets", "Slides", "Drive", "Calendar", "Gemini agent (web and mobile)"],
+      pricing: "Rolling out to new Workspace Business Standard and Plus customers first; existing Business and Enterprise over the coming weeks; no separate price published",
+      summary: "Google's agents for Workspace, launched with the Gemini agent, that you build in plain language for a role, function or ongoing project.",
+      capabilities: [
+        "Each team Mini gets its own verified Workspace account, @agents email address, Drive, Calendar and cloud computer, and starts with zero access to your private data.",
+        "Personal Minis run under your identity, only touch the files and tools you grant, and cannot send external messages without your approval.",
+        "Works across Gmail, Docs, Sheets, Slides, Drive, Chat and Calendar, plus Jira, Microsoft 365, Salesforce, ServiceNow and Slack via MCP.",
+        "Admins manage Minis, their designated human managers, policies and spending at gemini.admin.google.com; team Minis are off by default for Enterprise."
+      ],
+      sourceLabel: "workspace.google.com: Introducing the Gemini agent and minis",
+      sourceUrl: "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
     }
   ];
 

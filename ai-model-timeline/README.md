@@ -35,7 +35,7 @@ Then visit [http://localhost:8000](http://localhost:8000) in any modern browser 
    - Covers 55 milestone frontier models from ChatGPT (GPT-3.5) and LLaMA 1 up through Claude 3.7 Sonnet, DeepSeek-R1, GPT-4.5, OpenAI o3, Gemini 3.0 Ultra, and Gemini 3.8 Flash & Live, Gemini 4 Carbon, and Claude Fable 5.2 & Mythos 5.2, Muse Ember, Inkling 2 Small, Gemini 4 Hydrogen, Gemini 4 Neon, MAI Code 2, MAI Code 2 Flash, MAI Cyber 2 Flash, GPT-6.2 Astra, GPT-6.2 Sol, Inkling 2 Mini, Amazon Ergo, Qwen4-35B-A3B, GPT-6.3 Astra, Grok 4.7, and Gemini 4 Argon.
    - Tracks architecture (Dense vs Mixture-of-Experts), context window scaling (from 4k to 4,000,000 tokens), benchmark ratings (Chatbot Arena Elo, MMLU, SWE-bench, Math/AIME), and defining technical breakthroughs.
 
-   - **Frontier Personal Agents** section below the chart: 4 consumer agents tracked separately in `PERSONAL_AGENTS` (Grok Bot, Muse, dots, and Claude Duet), with status, powering model, surfaces, pricing and a primary-source link.
+   - **Frontier Personal Agents** section below the chart: 6 consumer agents tracked separately in `PERSONAL_AGENTS` (Gemini Spark, Grok Bot, Muse, dots, Claude Duet, and Gemini Minis), with status, powering model, surfaces, pricing and a primary-source link.
    - **Frontier AI Labs** section below the agents: 10 lab profiles in `FRONTIER_LABS` (Anthropic, Meta, DeepSeek, OpenAI, Thinking Machines Lab, Google DeepMind, Perplexity, Moonshot AI, Mistral AI, and SpaceXSI, formerly xAI) from Built In's "10 Frontier AI Labs to Know", each showing its model count and latest model on this timeline.
 
 3. **Rich Hover Flyout (WCAG 1.4.13 Compliant)**:
