@@ -1231,6 +1231,41 @@
       }
     },
     {
+      id: "deepseek-v41-flash",
+      name: "DeepSeek-V4.1-Flash",
+      shortName: "DeepSeek-V4.1-Flash",
+      lab: "deepseek",
+      releaseDate: "2026-09-10",
+      dateFormatted: "Sep 10, 2026 · 1017 checkpoint Oct 17 · 1214 checkpoint Dec 14, 2026",
+      year: 2026,
+      quarter: "Q3 2026",
+      category: "open-weights",
+      eloIndex: 1460,
+      contextWindow: "1,000,000 tokens (384K max output)",
+      architecture: "552B MoE, causal encoder-decoder (8B active for input / prefill, 16B for output / decode)",
+      license: "MIT License (open weights); API as deepseek-flash at $0.30 / $1.20 per M tokens peak, $0.006 cached input, half price off-peak",
+      isOpenWeights: true,
+      modalities: ["Text", "Code", "Vision"],
+      trainingParadigm: "Sparse MoE with a new causal encoder-decoder split; agentic and computer-use post-training in later checkpoints",
+      summary: "DeepSeek's first model in a new architecture family: a small-active-parameter open-weights MoE that DeepSeek says beats its own flagship V4-Pro, replacing V4-Flash on the API as deepseek-flash.",
+      breakthroughs: [
+        "Only 8B active parameters for input and 16B for output out of 552B, with KV cache using 1/4 the HBM and 1/8 the SSD storage of the previous generation.",
+        "DeepSeek reported 90.9 on GPQA Diamond, 3471 Codeforces rating and 62.8 on SEC-Bench Pro, ahead of its flagship V4-Pro; V4-Flash was retired and deepseek-v4-pro traffic rerouted to it.",
+        "The V4.1-Flash-1017 checkpoint (Oct 17) raised Terminal-Bench 4.0 from 31.2 to 42.3 and HLE (no tools) from 36.8 to 42.6.",
+        "The V4.1-Flash-1214 checkpoint (Dec 14) added background computer use (83.3 on OSWorld V2.1 offline subset, 61.1 on Terminal Bench 4.1) and was trained jointly on NVIDIA and Huawei Ascend 950DT chips, at unchanged API price."
+      ],
+      benchmarks: {
+        secBenchPro: "62.8%",
+        extra: {
+          "GPQA Diamond": "90.9",
+          "HLE (no tools)": "36.8 (42.6 @1017)",
+          "Codeforces": "3471",
+          "Terminal Bench 4.1": "61.1 (@1214)",
+          "OSWorld V2.1": "83.3 (@1214, offline subset)"
+        }
+      }
+    },
+    {
       id: "grok-47",
       name: "Grok 4.7",
       shortName: "Grok 4.7",
