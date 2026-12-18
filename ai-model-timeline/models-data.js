@@ -1835,6 +1835,68 @@
           "LVBench": "90.6%"
         }
       }
+    },
+    {
+      id: "mistral-5-flash",
+      name: "Mistral 5 Flash",
+      shortName: "Mistral 5 Flash",
+      lab: "mistral",
+      releaseDate: "2026-12-17",
+      dateFormatted: "Dec 17, 2026",
+      year: 2026,
+      quarter: "Q4 2026",
+      category: "open-weights",
+      eloIndex: 1485,
+      contextWindow: "Not disclosed",
+      architecture: "Open-weight Mixture-of-Experts (422B total parameters, 24B active)",
+      license: "Mistral Ecosystem Open-Weight 5 license (modified MIT); API $0.21 / $0.60 per M tokens, $0.025 cached input",
+      isOpenWeights: true,
+      modalities: ["Text", "Code"],
+      trainingParadigm: "Sparse MoE tuned for agentic coding; released in Preview",
+      summary: "The larger of Mistral's first two Mistral 5 models (nicknamed \"NemoChonks\"), an open-weight MoE released in Preview on the Mistral API, Hugging Face, OpenRouter and Mistral Vibe.",
+      breakthroughs: [
+        "Scores 40.4 on the Artificial Analysis Intelligence Index, one of two Mistral 5 models in the top five open-weight models.",
+        "77% Pass@1 on Mistral's internal benchmark of 200 merged monorepo PRs, versus 60% for Mistral Large 4 and 6% for Devstral 2.",
+        "Won 68% of Surge AI blind agentic-coding comparisons against Kimi K3.1 and 64% against DeepSeek-Flash-4.1-1214.",
+        "Priced at $0.21 input / $0.60 output per million tokens with 24B active parameters."
+      ],
+      benchmarks: {
+        extra: {
+          "AA Intelligence Idx": "40.4",
+          "Internal PR bench (Pass@1)": "77%",
+          "Surge blind win vs Kimi K3.1": "68%"
+        }
+      }
+    },
+    {
+      id: "mistral-5-nano",
+      name: "Mistral 5 Nano",
+      shortName: "Mistral 5 Nano",
+      lab: "mistral",
+      releaseDate: "2026-12-17",
+      dateFormatted: "Dec 17, 2026",
+      year: 2026,
+      quarter: "Q4 2026",
+      category: "open-weights",
+      eloIndex: 1442,
+      contextWindow: "Not disclosed",
+      architecture: "Open-weight Mixture-of-Experts (95B total parameters, 7B active); runs on a single NVIDIA Hopper GPU",
+      license: "Mistral Ecosystem Open-Weight 5 license (modified MIT); API $0.105 / $0.30 per M tokens, $0.0125 cached input",
+      isOpenWeights: true,
+      modalities: ["Text", "Code"],
+      trainingParadigm: "Sparse MoE optimized for intelligence per dollar; released in Preview",
+      summary: "The small Mistral 5 model: a 7B-active open-weight MoE that fits on one Hopper GPU, which Mistral says delivers more intelligence per dollar than any open model.",
+      breakthroughs: [
+        "Outperforms Mistral Large 4 while running more than 15x faster, per Mistral.",
+        "Ties for the highest Artificial Analysis Cyber Index score among open models, matching a model 28 times its size.",
+        "95B total / 7B active parameters, served from a single NVIDIA Hopper GPU.",
+        "Priced at $0.105 input / $0.30 output per million tokens, half of Mistral 5 Flash."
+      ],
+      benchmarks: {
+        extra: {
+          "Speed vs Mistral Large 4": ">15x faster"
+        }
+      }
     }
   ];
 
