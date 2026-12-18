@@ -32,10 +32,10 @@ Then visit [http://localhost:8000](http://localhost:8000) in any modern browser 
    - Distinctive lab brand color coding: OpenAI (emerald teal), Google DeepMind (electric blue), Anthropic (warm amber), Meta AI (violet), Mistral AI (blaze orange), xAI (steel silver), DeepSeek (sky azure).
 
 2. **Frontier AI Dataset (2022 – Late 2026)**:
-   - Covers 58 milestone frontier models from ChatGPT (GPT-3.5) and LLaMA 1 up through Claude 3.7 Sonnet, DeepSeek-R1, GPT-4.5, OpenAI o3, Gemini 3.0 Ultra, and Gemini 3.8 Flash & Live, Gemini 4 Carbon, and Claude Fable 5.2 & Mythos 5.2, Muse Ember, Inkling 2 Small, Gemini 4 Hydrogen, Gemini 4 Neon, MAI Code 2, MAI Code 2 Flash, MAI Cyber 2 Flash, GPT-6.2 Astra, GPT-6.2 Sol, Inkling 2 Mini, Amazon Ergo, Qwen4-35B-A3B, GPT-6.3 Astra, Grok 4.7, Gemini 4 Argon, DeepSeek-V4.1-Flash, and Mistral 5 Flash & Nano.
+   - Covers 59 milestone frontier models from ChatGPT (GPT-3.5) and LLaMA 1 up through Claude 3.7 Sonnet, DeepSeek-R1, GPT-4.5, OpenAI o3, Gemini 3.0 Ultra, and Gemini 3.8 Flash & Live, Gemini 4 Carbon, and Claude Fable 5.2 & Mythos 5.2, Muse Ember, Inkling 2 Small, Gemini 4 Hydrogen, Gemini 4 Neon, MAI Code 2, MAI Code 2 Flash, MAI Cyber 2 Flash, GPT-6.2 Astra, GPT-6.2 Sol, Inkling 2 Mini, Amazon Ergo, Qwen4-35B-A3B, GPT-6.3 Astra, Grok 4.7, Gemini 4 Argon, DeepSeek-V4.1-Flash, Mistral 5 Flash & Nano, and Gemini Helium.
    - Tracks architecture (Dense vs Mixture-of-Experts), context window scaling (from 4k to 4,000,000 tokens), benchmark ratings (Chatbot Arena Elo, MMLU, SWE-bench, Math/AIME), and defining technical breakthroughs.
 
-   - **Frontier Personal Agents** section below the chart: 6 consumer agents tracked separately in `PERSONAL_AGENTS` (Gemini Spark, Grok Bot, Muse, dots, Claude Duet, and Gemini Minis), with status, powering model, surfaces, pricing and a primary-source link.
+   - **Frontier Personal Agents** section below the chart: 7 consumer agents tracked separately in `PERSONAL_AGENTS` (Gemini Spark, Grok Bot, Muse, dots, Claude Duet, Gemini Minis, and Gemini agent), with status, powering model, surfaces, pricing and a primary-source link.
    - **Frontier AI Labs** section below the agents: 10 lab profiles in `FRONTIER_LABS` (Anthropic, Meta, DeepSeek, OpenAI, Thinking Machines Lab, Google DeepMind, Perplexity, Moonshot AI, Mistral AI, and SpaceXSI, formerly xAI) from Built In's "10 Frontier AI Labs to Know", each showing its model count and latest model on this timeline.
 
 3. **Rich Hover Flyout (WCAG 1.4.13 Compliant)**:
@@ -76,6 +76,6 @@ frontier-ai-timeline/
 ├── index.html       # Semantic HTML5 markup, accessible popover containers & controls
 ├── styles.css       # Dark theme tokens, responsive layouts, glassmorphism, scrollbars
 ├── app.js           # Interactive state, view renderers, collision detection, event handlers
-├── models-data.js   # Structured dataset of 58 frontier models (2022 - 2026)
+├── models-data.js   # Structured dataset of 59 frontier models (2022 - 2026)
 └── README.md        # Documentation and quick start guide
 ```

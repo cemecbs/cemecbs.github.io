@@ -1897,6 +1897,40 @@
           "Speed vs Mistral Large 4": ">15x faster"
         }
       }
+    },
+    {
+      id: "gemini-helium",
+      name: "Gemini Helium",
+      shortName: "Gemini Helium",
+      lab: "google",
+      releaseDate: "2026-12-18",
+      dateFormatted: "Dec 18, 2026",
+      year: 2026,
+      quarter: "Q4 2026",
+      category: "efficient",
+      eloIndex: 1508,
+      contextWindow: "1,048,576 tokens (65,536 default max output)",
+      architecture: "Fast, efficient Gemini model for high-volume work and parallel subagents, with thinking levels up to xhigh",
+      license: "Proprietary API ($1.50 / $7.50 per M tokens; $0.75 / $3.75 Batch and Flex)",
+      isOpenWeights: false,
+      modalities: ["Text", "Vision", "Audio", "Video", "PDF"],
+      trainingParadigm: "Adjustable thinking depth; built to run as subagents under Gemini 4 Neon",
+      summary: "Google's successor to Gemini 4 Hydrogen at the same price, using over 40% fewer output tokens while matching its top intelligence score; rolling out across the Gemini API, AI Studio, Antigravity and the Gemini app.",
+      breakthroughs: [
+        "Scores 55 on the Artificial Analysis Intelligence Index v5.1 at xhigh thinking, vs 50 for Gemini 4 Hydrogen.",
+        "Uses over 40% fewer output tokens than Hydrogen at default thinking; live coding costs fall 20-30% at medium thinking.",
+        "GraphWalks long-context (256k-1M tokens): 86.8% vs 58.5% for Hydrogen. Agents' Last Exam: 74.3%.",
+        "Indirect prompt-injection attack success of 1.3% on Gray Swan's IPI Benchmark 2.0, vs 3.7% for Hydrogen."
+      ],
+      benchmarks: {
+        extra: {
+          "AA Intelligence Idx v5.1": "55 (xhigh)",
+          "HLE-Diamond": "64.7%",
+          "Agents' Last Exam": "74.3%",
+          "GraphWalks 256k-1M": "86.8%",
+          "Arena Code WebDev": "1,755"
+        }
+      }
     }
   ];
 
@@ -1992,18 +2026,19 @@
       name: "Claude Duet",
       lab: "anthropic",
       releaseDate: "2026-10-21",
-      dateFormatted: "Oct 21, 2026",
-      status: "Research preview (waitlist)",
+      dateFormatted: "Oct 21, 2026 (research preview) · out of preview Dec 10, 2026",
+      status: "Available, no waitlist (Pro, Max, Ultra, Team; not in EEA, UK or Switzerland)",
       formFactor: "Standalone app where Claude works as a proactive agent on a cloud VM with its own browser",
       poweredBy: "Claude Opus 5.5",
       surfaces: ["iOS", "Android", "claude.ai"],
-      pricing: "Included in Pro, Max and Ultra (US first); shares the usual Claude usage limits",
+      pricing: "Included in Pro, Max, Ultra and Team plans in supported countries; shares the usual Claude usage limits",
       summary: "Anthropic's proactive personal agent app, which sends a morning brief and checks connected accounts every few hours.",
       capabilities: [
         "Access to over 6,000 connectors and plugins in the Claude Marketplace, plus memory and skills from the Claude account.",
         "Waits for approval before sending messages, making payments, signing documents or deleting anything.",
         "Trading securities and moving money between accounts are off-limits even with approval.",
-        "Purchases go through Link (Stripe) with a virtual card, and Shop Pay checkout."
+        "Purchases go through Link (Stripe) with a virtual card, and Shop Pay checkout.",
+        "Left research preview on Dec 10, 2026: no waitlist on Pro, Max, Ultra and Team in supported countries (not the EEA, UK or Switzerland)."
       ],
       sourceLabel: "claude.com: Claude Duet",
       sourceUrl: "https://claude.com/blog/claude-duet"
@@ -2028,6 +2063,27 @@
       ],
       sourceLabel: "workspace.google.com: Introducing the Gemini agent and minis",
       sourceUrl: "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    },
+    {
+      id: "gemini-agent",
+      name: "Gemini agent",
+      lab: "google",
+      releaseDate: "2026-12-14",
+      dateFormatted: "Dec 14, 2026",
+      status: "Rolling out (US, Canada, Australia, South Korea); more countries early 2027",
+      formFactor: "Agent tab in the Gemini app: one continuous thread for questions, plans and background errands, run in isolated cloud VMs",
+      poweredBy: "Not disclosed",
+      surfaces: ["Android", "iOS", "Web", "macOS", "Windows", "Google Messages (beta, Android)"],
+      pricing: "Free for eligible users; no paid tier announced",
+      summary: "Google's consumer personal agent in the Gemini app that stays ahead of your day with a morning rundown and nudges, and runs errands in the background.",
+      capabilities: [
+        "Morning rundown plus mid-day nudges about things like unpaid invoices, double bookings and urgent emails.",
+        "Calls businesses for quotes, availability or appointments, then summarizes the call in chat (US, CA, AU and NZ).",
+        "Monitors prices and checks out with Google Pay (US only); signs in through Google Password Manager with permission.",
+        "Sends and purchases need a voice or one-tap confirmation; background work runs in hardware-isolated VMs on Google Cloud's Agent Compute Engine."
+      ],
+      sourceLabel: "blog.google: Meet the new Gemini agent",
+      sourceUrl: "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
     }
   ];
 
